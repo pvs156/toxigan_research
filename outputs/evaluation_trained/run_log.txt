@@ -1,0 +1,69 @@
+2025-10-30 01:13:57,645 - utils_common - INFO - === Stage 6: Model Evaluation ===
+2025-10-30 01:13:57,645 - utils_common - INFO - Model path: outputs\models\best_model.pt
+2025-10-30 01:13:57,647 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:13:57,647 - utils_common - INFO - Output directory: outputs\evaluation_trained
+2025-10-30 01:13:57,647 - utils_common - INFO - Batch size: 16
+2025-10-30 01:13:57,647 - utils_common - INFO - Device: cpu
+2025-10-30 01:13:57,648 - utils_common - INFO - Generate plots: True
+2025-10-30 01:13:57,648 - utils_common - INFO - Loading dataset components...
+2025-10-30 01:13:57,816 - utils_common - INFO - Loaded 371 total samples
+2025-10-30 01:13:57,818 - utils_common - WARNING - No test samples found! Using a subset of training data for demonstration.
+2025-10-30 01:13:57,818 - utils_common - INFO - Evaluating on 75 test samples
+2025-10-30 01:13:57,822 - utils_common - INFO - Created test loader with 5 batches
+2025-10-30 01:13:57,822 - utils_common - INFO - Loading trained model from outputs\models\best_model.pt
+2025-10-30 01:13:57,951 - utils_common - ERROR - Evaluation failed: Error(s) in loading state_dict for SimpleBindingModel:
+	Missing key(s) in state_dict: "ligand_encoder.atom_embedding.weight", "ligand_encoder.convs.0.bias", "ligand_encoder.convs.0.lin.weight", "ligand_encoder.convs.1.bias", "ligand_encoder.convs.1.lin.weight", "ligand_encoder.convs.2.bias", "ligand_encoder.convs.2.lin.weight", "ligand_encoder.batch_norms.0.weight", "ligand_encoder.batch_norms.0.bias", "ligand_encoder.batch_norms.0.running_mean", "ligand_encoder.batch_norms.0.running_var", "ligand_encoder.batch_norms.1.weight", "ligand_encoder.batch_norms.1.bias", "ligand_encoder.batch_norms.1.running_mean", "ligand_encoder.batch_norms.1.running_var", "ligand_encoder.batch_norms.2.weight", "ligand_encoder.batch_norms.2.bias", "ligand_encoder.batch_norms.2.running_mean", "ligand_encoder.batch_norms.2.running_var", "protein_encoder.layers.0.weight", "protein_encoder.layers.0.bias", "protein_encoder.layers.3.weight", "protein_encoder.layers.3.bias", "protein_encoder.layers.6.weight", "protein_encoder.layers.6.bias", "fusion.3.weight", "fusion.3.bias", "fusion.6.weight", "fusion.6.bias". 
+	Unexpected key(s) in state_dict: "atom_embedding.weight", "conv1.bias", "conv1.lin.weight", "bn1.module.weight", "bn1.module.bias", "bn1.module.running_mean", "bn1.module.running_var", "bn1.module.num_batches_tracked", "conv2.bias", "conv2.lin.weight", "bn2.module.weight", "bn2.module.bias", "bn2.module.running_mean", "bn2.module.running_var", "bn2.module.num_batches_tracked", "protein_encoder.0.weight", "protein_encoder.0.bias", "protein_encoder.1.weight", "protein_encoder.1.bias", "protein_encoder.4.weight", "protein_encoder.4.bias", "protein_encoder.5.weight", "protein_encoder.5.bias", "fusion.8.weight", "fusion.8.bias", "fusion.1.weight", "fusion.1.bias", "fusion.4.weight", "fusion.4.bias", "fusion.5.weight", "fusion.5.bias". 
+	size mismatch for fusion.0.weight: copying a param with shape torch.Size([128, 192]) from checkpoint, the shape in current model is torch.Size([256, 256]).
+	size mismatch for fusion.0.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).
+2025-10-30 01:14:38,596 - utils_common - INFO - === Stage 6: Model Evaluation ===
+2025-10-30 01:14:38,596 - utils_common - INFO - Model path: outputs\models\best_model.pt
+2025-10-30 01:14:38,597 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:14:38,597 - utils_common - INFO - Output directory: outputs\evaluation_trained
+2025-10-30 01:14:38,598 - utils_common - INFO - Batch size: 16
+2025-10-30 01:14:38,599 - utils_common - INFO - Device: cpu
+2025-10-30 01:14:38,599 - utils_common - INFO - Generate plots: True
+2025-10-30 01:14:38,600 - utils_common - INFO - Loading dataset components...
+2025-10-30 01:14:38,785 - utils_common - INFO - Loaded 371 total samples
+2025-10-30 01:14:38,787 - utils_common - WARNING - No test samples found! Using a subset of training data for demonstration.
+2025-10-30 01:14:38,788 - utils_common - INFO - Evaluating on 75 test samples
+2025-10-30 01:14:38,791 - utils_common - INFO - Created test loader with 5 batches
+2025-10-30 01:14:38,791 - utils_common - INFO - Loading trained model from outputs\models\best_model.pt
+2025-10-30 01:14:38,821 - utils_common - INFO - Loading ImprovedBindingModel
+2025-10-30 01:14:38,949 - utils_common - INFO - Loaded model state dict from checkpoint
+2025-10-30 01:14:38,950 - utils_common - INFO - Model loaded and set to evaluation mode
+2025-10-30 01:14:38,950 - utils_common - INFO - Evaluating model on 5 batches...
+2025-10-30 01:14:39,405 - utils_common - INFO - Collected 75 predictions
+2025-10-30 01:14:39,406 - utils_common - INFO - Computing evaluation metrics...
+2025-10-30 01:14:39,413 - utils_common - INFO - Saved metrics to outputs\evaluation_trained\metrics.json
+2025-10-30 01:14:39,414 - utils_common - INFO - ==================================================
+2025-10-30 01:14:39,414 - utils_common - INFO - MODEL EVALUATION RESULTS
+2025-10-30 01:14:39,414 - utils_common - INFO - ==================================================
+2025-10-30 01:14:39,415 - utils_common - INFO - Metric          Value     
+2025-10-30 01:14:39,415 - utils_common - INFO - -------------------------
+2025-10-30 01:14:39,415 - utils_common - INFO - RMSE            1.440
+2025-10-30 01:14:39,415 - utils_common - INFO - MAE             1.074
+2025-10-30 01:14:39,415 - utils_common - INFO - R²              -0.054
+2025-10-30 01:14:39,416 - utils_common - INFO - Spearman R      0.152
+2025-10-30 01:14:39,416 - utils_common - INFO - Pearson R       0.321
+2025-10-30 01:14:39,418 - utils_common - INFO - 
+2025-10-30 01:14:39,418 - utils_common - INFO - Additional Statistics:
+2025-10-30 01:14:39,418 - utils_common - INFO - Samples                      75
+2025-10-30 01:14:39,418 - utils_common - INFO - Mean Residual            -0.328
+2025-10-30 01:14:39,418 - utils_common - INFO - Std Residual              1.402
+2025-10-30 01:14:39,419 - utils_common - INFO - 
+2025-10-30 01:14:39,419 - utils_common - INFO - Prediction Accuracy:
+2025-10-30 01:14:39,419 - utils_common - INFO - Within ±0.5 pAff          33.3%
+2025-10-30 01:14:39,419 - utils_common - INFO - Within ±1.0 pAff          57.3%
+2025-10-30 01:14:39,419 - utils_common - INFO - Within ±2.0 pAff          86.7%
+2025-10-30 01:14:39,419 - utils_common - INFO - 
+2025-10-30 01:14:39,420 - utils_common - INFO - Data Statistics:
+2025-10-30 01:14:39,420 - utils_common - INFO - True pAff Range      5.04 - 7.85
+2025-10-30 01:14:39,420 - utils_common - INFO - Pred pAff Range      6.12 - 6.12
+2025-10-30 01:14:39,420 - utils_common - INFO - ==================================================
+2025-10-30 01:14:39,420 - utils_common - INFO - Generating evaluation plots...
+2025-10-30 01:14:45,394 - utils_common - INFO - Plots saved to output directory
+2025-10-30 01:14:45,411 - utils_common - INFO - Saved detailed predictions to outputs\evaluation_trained\predictions.csv
+2025-10-30 01:14:45,411 - utils_common - INFO - === Evaluation Complete ===
+2025-10-30 01:14:45,411 - utils_common - INFO - Runtime: 6.82 seconds
+2025-10-30 01:14:45,411 - utils_common - INFO - Results saved to: outputs\evaluation_trained

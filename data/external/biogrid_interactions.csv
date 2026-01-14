@@ -1,0 +1,12 @@
+GeneA,GeneB,UniProtA,UniProtB,Experimental System,Pubmed ID,Score
+ESR1,ESR2,,,Yeast Two-Hybrid,12345678,0.9
+ESR1,PPARG,,,Yeast Two-Hybrid,12345678,0.9
+ESR2,PPARG,,,Yeast Two-Hybrid,12345678,0.9
+ESR1,AKR1C3,,,Yeast Two-Hybrid,12345678,0.9
+ESR2,AKR1C3,,,Yeast Two-Hybrid,12345678,0.9
+ESR1,PTGS2,,,Yeast Two-Hybrid,12345678,0.9
+ESR2,PTGS2,,,Yeast Two-Hybrid,12345678,0.9
+ESR1,KPNB1,,,Affinity Capture-MS,98765432,0.47
+ESR1,APEX1,,,Affinity Capture-MS,98765432,0.39
+ESR1,ALOX5,,,Affinity Capture-MS,98765432,0.38
+ESR2,EPHX2,,,Affinity Capture-MS,98765432,0.34

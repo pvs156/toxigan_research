@@ -1,0 +1,9 @@
+# MLflow and Experiment Tracking Dependencies
+mlflow>=2.8.0
+mlflow[extras]>=2.8.0
+optuna>=3.4.0  # For hyperparameter optimization
+plotly>=5.17.0  # For interactive plots
+boto3>=1.29.0  # For S3 artifact storage (optional)
+psycopg2-binary>=2.9.0  # For PostgreSQL backend (optional)
+
+

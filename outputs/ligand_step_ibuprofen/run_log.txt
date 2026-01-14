@@ -1,0 +1,48 @@
+2025-10-30 01:32:44,932 - utils_common - INFO - === Stage 2: Ligand Feature Extraction ===
+2025-10-30 01:32:44,933 - utils_common - INFO - Data directory: .
+2025-10-30 01:32:44,933 - utils_common - INFO - Output directory: outputs\ligand_step_ibuprofen
+2025-10-30 01:32:44,933 - utils_common - INFO - Max atoms: 100
+2025-10-30 01:32:44,933 - utils_common - INFO - Workers: 1
+2025-10-30 01:32:44,936 - utils_common - INFO - Found 11 TSV files: ['1S9P-DES_Validation_Affinities.tsv', '1S9Q-OHT_Validation_Affinities.tsv', '1ZUC-T98_Validation_Affinities.tsv', '2J7X-EST_Validation_Affinities.tsv', '2W8Y-486_Validation_Affinities.tsv', '2W8Y-NDR_Validation_Affinities.tsv', '3HQ5-GKK_Validation_Affinities.tsv', 'demo_nsaid_fixed.tsv', 'demo_nsaid_inference.tsv', 'ibuprofen_for_processing.tsv', 'ibuprofen_test.tsv']
+2025-10-30 01:32:44,937 - utils_common - INFO - Processing 11 TSV files for ligands
+2025-10-30 01:32:44,937 - utils_common - INFO - Processing: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:32:44,962 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:32:44,982 - utils_common - INFO - Processing: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:32:44,995 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:32:45,059 - utils_common - INFO - Processing: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:32:45,071 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:32:45,124 - utils_common - INFO - Processing: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:32:45,133 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:32:45,140 - utils_common - INFO - Processing: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:32:45,159 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:32:45,365 - utils_common - INFO - Processing: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:32:45,377 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:32:45,430 - utils_common - INFO - Processing: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:32:45,439 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:32:45,508 - utils_common - INFO - Processing: demo_nsaid_fixed.tsv
+2025-10-30 01:32:45,528 - utils_common - INFO - Loaded 5 records from demo_nsaid_fixed.tsv
+2025-10-30 01:32:45,529 - utils_common - ERROR - Missing required column 'Ligand SMILES' in demo_nsaid_fixed.tsv
+2025-10-30 01:32:45,529 - utils_common - INFO - Processing: demo_nsaid_inference.tsv
+2025-10-30 01:32:45,540 - utils_common - INFO - Loaded 10 records from demo_nsaid_inference.tsv
+2025-10-30 01:32:45,541 - utils_common - ERROR - Missing required column 'Ligand SMILES' in demo_nsaid_inference.tsv
+2025-10-30 01:32:45,541 - utils_common - INFO - Processing: ibuprofen_for_processing.tsv
+2025-10-30 01:32:45,551 - utils_common - INFO - Loaded 1 records from ibuprofen_for_processing.tsv
+2025-10-30 01:32:45,551 - utils_common - ERROR - Missing required column 'Ligand SMILES' in ibuprofen_for_processing.tsv
+2025-10-30 01:32:45,551 - utils_common - INFO - Processing: ibuprofen_test.tsv
+2025-10-30 01:32:45,561 - utils_common - INFO - Loaded 3 records from ibuprofen_test.tsv
+2025-10-30 01:32:45,561 - utils_common - ERROR - Missing required column 'Ligand SMILES' in ibuprofen_test.tsv
+2025-10-30 01:32:45,561 - utils_common - INFO - QC Statistics: {'unique_smiles': 375, 'total_processed': 383}
+2025-10-30 01:32:45,568 - utils_common - INFO - Found 375 unique SMILES
+2025-10-30 01:32:45,568 - utils_common - INFO - Created 383 pair mappings
+2025-10-30 01:32:45,568 - utils_common - INFO - Generating molecular representations (3D graphs with 2D fallback)...
+2025-10-30 01:32:45,716 - utils_common - INFO - Successfully processed 375 molecules
+2025-10-30 01:32:45,727 - utils_common - INFO - Representation type statistics:
+2025-10-30 01:32:45,728 - utils_common - INFO -   UNKNOWN: 375
+2025-10-30 01:32:45,728 - utils_common - INFO - QC flag statistics:
+2025-10-30 01:32:45,728 - utils_common - INFO -   OK: 375
+2025-10-30 01:32:45,840 - utils_common - INFO - Saved ligand manifest: outputs\ligand_step_ibuprofen\ligand_manifest.parquet
+2025-10-30 01:32:45,840 - utils_common - INFO - Saved pair index: outputs\ligand_step_ibuprofen\pair_index_lig.parquet
+2025-10-30 01:32:45,840 - utils_common - INFO - === Stage 2 Complete ===
+2025-10-30 01:32:45,840 - utils_common - INFO - Runtime: 0.90 seconds
+2025-10-30 01:32:45,840 - utils_common - INFO - Unique molecules: 375
+2025-10-30 01:32:45,840 - utils_common - INFO - Cache directory: C:\Users\Asus\Downloads\Projects\toxigan\outputs\ligand_step\cache\lig

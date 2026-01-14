@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "total_drugs": 9,
+    "total_predictions": 27,
+    "receptors": [
+      "AR",
+      "ESR1",
+      "ESR2"
+    ],
+    "male_receptor": "AR",
+    "female_receptors": [
+      "ESR1",
+      "ESR2"
+    ]
+  },
+  "drug_statistics": [
+    {
+      "Drug": "naproxen",
+      "Male_Max_pAff": 0.0082828681915998,
+      "Male_Min_pAff": 0.0082828681915998,
+      "Male_Mean_pAff": 0.0082828681915998,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0865069180727005,
+      "Female_Min_pAff": -0.0868102312088012,
+      "Female_Mean_pAff": -0.08665857464075086,
+      "Female_Std_pAff": 0.00015165656805034983,
+      "Disproportionity_Score": 1.7230926624147356,
+      "Sex_Ratio": -0.09574804392683219,
+      "Range_Difference": -0.00030331313610069965,
+      "Disproportionity_CV": 0.0017500468785582115,
+      "Absolute_Difference": 0.0947897862643003
+    },
+    {
+      "Drug": "ibuprofen",
+      "Male_Max_pAff": 0.0080753080546855,
+      "Male_Min_pAff": 0.0080753080546855,
+      "Male_Mean_pAff": 0.0080753080546855,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0883895456790924,
+      "Female_Min_pAff": -0.0886673480272293,
+      "Female_Mean_pAff": -0.08852844685316084,
+      "Female_Std_pAff": 0.00013890117406845093,
+      "Disproportionity_Score": 1.7125804571270549,
+      "Sex_Ratio": -0.09136044305515227,
+      "Range_Difference": -0.00027780234813690186,
+      "Disproportionity_CV": 0.0015690004626291664,
+      "Absolute_Difference": 0.09646485373377789
+    },
+    {
+      "Drug": "diclofenac",
+      "Male_Max_pAff": 0.0075514838099479,
+      "Male_Min_pAff": 0.0075514838099479,
+      "Male_Mean_pAff": 0.0075514838099479,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0851925238966941,
+      "Female_Min_pAff": -0.085549883544445,
+      "Female_Mean_pAff": -0.08537120372056956,
+      "Female_Std_pAff": 0.00017867982387544806,
+      "Disproportionity_Score": 1.704947903528788,
+      "Sex_Ratio": -0.08864021705830616,
+      "Range_Difference": -0.0003573596477508961,
+      "Disproportionity_CV": 0.002092975336980009,
+      "Absolute_Difference": 0.092744007706642
+    },
+    {
+      "Drug": "indomethacin",
+      "Male_Max_pAff": 0.0073289759457111,
+      "Male_Min_pAff": 0.0073289759457111,
+      "Male_Mean_pAff": 0.0073289759457111,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0845201089978218,
+      "Female_Min_pAff": -0.0846735835075378,
+      "Female_Mean_pAff": -0.0845968462526798,
+      "Female_Std_pAff": 7.673725485800309e-05,
+      "Disproportionity_Score": 1.7023305676939,
+      "Sex_Ratio": -0.08671280755092234,
+      "Range_Difference": -0.00015347450971600618,
+      "Disproportionity_CV": 0.0009070935650343144,
+      "Absolute_Difference": 0.09184908494353289
+    },
+    {
+      "Drug": "acetaminophen",
+      "Male_Max_pAff": 0.0060324408113956,
+      "Male_Min_pAff": 0.0060324408113956,
+      "Male_Mean_pAff": 0.0060324408113956,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0848855525255203,
+      "Female_Min_pAff": -0.0852997601032257,
+      "Female_Mean_pAff": -0.08509265631437299,
+      "Female_Std_pAff": 0.0002071037888526986,
+      "Disproportionity_Score": 1.6615851857543837,
+      "Sex_Ratio": -0.07106557749720703,
+      "Range_Difference": -0.0004142075777053972,
+      "Disproportionity_CV": 0.002433862072510207,
+      "Absolute_Difference": 0.0909179933369159
+    },
+    {
+      "Drug": "celecoxib",
+      "Male_Max_pAff": 0.005598708987236,
+      "Male_Min_pAff": 0.005598708987236,
+      "Male_Mean_pAff": 0.005598708987236,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0845946818590164,
+      "Female_Min_pAff": -0.0848747640848159,
+      "Female_Mean_pAff": -0.08473472297191614,
+      "Female_Std_pAff": 0.00014004111289974558,
+      "Disproportionity_Score": 1.6511805436648797,
+      "Sex_Ratio": -0.0661827536223457,
+      "Range_Difference": -0.00028008222579949116,
+      "Disproportionity_CV": 0.001652700427735626,
+      "Absolute_Difference": 0.0901933908462524
+    },
+    {
+      "Drug": "aspirin",
+      "Male_Max_pAff": 0.0045162811875343,
+      "Male_Min_pAff": 0.0045162811875343,
+      "Male_Mean_pAff": 0.0045162811875343,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.0838771760463714,
+      "Female_Min_pAff": -0.0840352326631546,
+      "Female_Mean_pAff": -0.083956204354763,
+      "Female_Std_pAff": 7.90283083915988e-05,
+      "Disproportionity_Score": 1.6229293541000605,
+      "Sex_Ratio": -0.05384398236103561,
+      "Range_Difference": -0.0001580566167831976,
+      "Disproportionity_CV": 0.0009413039691225079,
+      "Absolute_Difference": 0.08839345723390571
+    },
+    {
+      "Drug": "meloxicam",
+      "Male_Max_pAff": 0.003176737576723,
+      "Male_Min_pAff": 0.003176737576723,
+      "Male_Mean_pAff": 0.003176737576723,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.083337515592575,
+      "Female_Min_pAff": -0.0835910439491272,
+      "Female_Mean_pAff": -0.08346427977085111,
+      "Female_Std_pAff": 0.0001267641782760967,
+      "Disproportionity_Score": 1.5849763159484185,
+      "Sex_Ratio": -0.03811893784131516,
+      "Range_Difference": -0.0002535283565521934,
+      "Disproportionity_CV": 0.0015187835877111056,
+      "Absolute_Difference": 0.086514253169298
+    },
+    {
+      "Drug": "piroxicam",
+      "Male_Max_pAff": 0.003176737576723,
+      "Male_Min_pAff": 0.003176737576723,
+      "Male_Mean_pAff": 0.003176737576723,
+      "Male_Std_pAff": 0.0,
+      "Female_Max_pAff": -0.083337515592575,
+      "Female_Min_pAff": -0.0835910439491272,
+      "Female_Mean_pAff": -0.08346427977085111,
+      "Female_Std_pAff": 0.0001267641782760967,
+      "Disproportionity_Score": 1.5849763159484185,
+      "Sex_Ratio": -0.03811893784131516,
+      "Range_Difference": -0.0002535283565521934,
+      "Disproportionity_CV": 0.0015187835877111056,
+      "Absolute_Difference": 0.086514253169298
+    }
+  ],
+  "overall_statistics": {
+    "mean_disproportionity": 1.6609554784645155,
+    "std_disproportionity": 0.05392239540769483,
+    "max_disproportionity": 1.7230926624147356,
+    "min_disproportionity": 1.5849763159484185,
+    "mean_sex_ratio": -0.06997685563938129,
+    "mean_absolute_diff": 0.09093123115599146
+  },
+  "top_disproportionity_drugs": [
+    {
+      "Drug": "naproxen",
+      "Disproportionity_Score": 1.7230926624147356
+    },
+    {
+      "Drug": "ibuprofen",
+      "Disproportionity_Score": 1.7125804571270549
+    },
+    {
+      "Drug": "diclofenac",
+      "Disproportionity_Score": 1.704947903528788
+    },
+    {
+      "Drug": "indomethacin",
+      "Disproportionity_Score": 1.7023305676939
+    },
+    {
+      "Drug": "acetaminophen",
+      "Disproportionity_Score": 1.6615851857543837
+    }
+  ]
+}

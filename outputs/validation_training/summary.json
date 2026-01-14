@@ -1,0 +1,26 @@
+{
+  "total_samples": 503,
+  "unique_proteins": 7,
+  "unique_ligands": 491,
+  "affinity_types": {
+    "IC50": 272,
+    "EC50": 109,
+    "Kd": 70,
+    "Ki": 52
+  },
+  "targets": {
+    "Progesterone receptor": 315,
+    "Testis-specific androgen-binding protein": 71,
+    "Estrogen-related receptor gamma": 37,
+    "Androgen receptor": 37,
+    "Androgen Receptor": 24,
+    "Estrogen-Related Receptor, gamma": 11,
+    "Estrogen receptor": 8
+  },
+  "pAff_range": {
+    "min": 3.638272163982407,
+    "max": 11.443697499232712,
+    "mean": 7.479385810094035,
+    "std": 1.4029638482680427
+  }
+}

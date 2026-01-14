@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.9504373177842566,
+  "precision": 0.9902912621359223,
+  "recall": 0.95625,
+  "f1_score": 0.972972972972973,
+  "auc": 0.9025135869565217,
+  "confusion_matrix": [
+    [
+      20,
+      3
+    ],
+    [
+      14,
+      306
+    ]
+  ],
+  "test_samples": 343,
+  "positive_samples": 320,
+  "negative_samples": 23,
+  "positive_predictions": 309,
+  "negative_predictions": 34,
+  "input_dimension": 290
+}

@@ -1,0 +1,35 @@
+2025-10-29 23:59:41,027 - utils_common - INFO - === Stage 1: Protein Feature Extraction ===
+2025-10-29 23:59:41,028 - utils_common - INFO - Data directory: .
+2025-10-29 23:59:41,029 - utils_common - INFO - Output directory: outputs\protein_step
+2025-10-29 23:59:41,030 - utils_common - INFO - Model: facebook/esm2_t6_8M_UR50D
+2025-10-29 23:59:41,030 - utils_common - INFO - Device: cpu
+2025-10-29 23:59:41,032 - utils_common - INFO - Found 7 TSV files: ['1S9P-DES_Validation_Affinities.tsv', '1S9Q-OHT_Validation_Affinities.tsv', '1ZUC-T98_Validation_Affinities.tsv', '2J7X-EST_Validation_Affinities.tsv', '2W8Y-486_Validation_Affinities.tsv', '2W8Y-NDR_Validation_Affinities.tsv', '3HQ5-GKK_Validation_Affinities.tsv']
+2025-10-29 23:59:41,032 - utils_common - INFO - Processing 7 TSV files
+2025-10-29 23:59:41,033 - utils_common - INFO - Processing: 1S9P-DES_Validation_Affinities.tsv
+2025-10-29 23:59:41,062 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-29 23:59:41,076 - utils_common - INFO - Processing: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-29 23:59:41,097 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-29 23:59:41,109 - utils_common - INFO - Processing: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-29 23:59:41,130 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-29 23:59:41,141 - utils_common - INFO - Processing: 2J7X-EST_Validation_Affinities.tsv
+2025-10-29 23:59:41,153 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-29 23:59:41,158 - utils_common - INFO - Processing: 2W8Y-486_Validation_Affinities.tsv
+2025-10-29 23:59:41,192 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-29 23:59:41,224 - utils_common - INFO - Processing: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-29 23:59:41,242 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-29 23:59:41,251 - utils_common - INFO - Processing: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-29 23:59:41,276 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-29 23:59:41,291 - utils_common - INFO - QC Statistics: {'unique_sequences': 4, 'total_processed': 383}
+2025-10-29 23:59:41,299 - utils_common - INFO - Found 4 unique protein sequences
+2025-10-29 23:59:41,300 - utils_common - INFO - Created 383 pair mappings
+2025-10-29 23:59:41,301 - utils_common - INFO - Extracting protein embeddings...
+2025-10-29 23:59:41,316 - utils_common - INFO - Loading ESM-2 model: facebook/esm2_t6_8M_UR50D
+2025-10-29 23:59:49,212 - utils_common - INFO - Model loaded on device: cpu
+2025-10-29 23:59:53,842 - utils_common - INFO - Successfully processed 4 sequences
+2025-10-29 23:59:54,123 - utils_common - INFO - Saved protein manifest: outputs\protein_step\protein_manifest.parquet
+2025-10-29 23:59:54,124 - utils_common - INFO - Saved pair index: outputs\protein_step\pair_index.parquet
+2025-10-29 23:59:54,125 - utils_common - INFO - === Stage 1 Complete ===
+2025-10-29 23:59:54,126 - utils_common - INFO - Runtime: 13.09 seconds
+2025-10-29 23:59:54,126 - utils_common - INFO - Unique sequences: 4
+2025-10-29 23:59:54,127 - utils_common - INFO - Embedding dimension: 320
+2025-10-29 23:59:54,127 - utils_common - INFO - Cache directory: C:\Users\Asus\Downloads\Projects\toxigan\outputs\protein_step\cache\prot

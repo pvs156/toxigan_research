@@ -1,0 +1,32 @@
+# Stage 2: Ligand Feature Extraction Requirements
+
+# Core ML libraries
+torch>=2.0.0
+torch-geometric>=2.3.0
+numpy>=1.21.0
+pandas>=1.5.0
+
+# Chemistry libraries
+rdkit>=2022.9.1
+
+# Utilities
+tqdm>=4.64.0
+multiprocessing-logging>=0.3.4
+
+# File I/O
+pyarrow>=9.0.0  # For parquet files
+
+# Optional: Additional RDKit dependencies
+# rdkit-pypi  # Alternative RDKit installation
+
+
+
+
+
+
+
+
+
+
+
+

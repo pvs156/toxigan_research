@@ -1,0 +1,36 @@
+2025-10-30 01:20:25,579 - utils_common - INFO - === Stage 5: NSAID Inference ===
+2025-10-30 01:20:25,579 - utils_common - INFO - Model path: outputs\models\best_model.pt
+2025-10-30 01:20:25,579 - utils_common - INFO - NSAID directory: C:\Users\Asus\Downloads\Bindingdb_NSAID
+2025-10-30 01:20:25,580 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 01:20:25,580 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 01:20:25,580 - utils_common - INFO - Output directory: outputs\inference_nsaid_trained
+2025-10-30 01:20:25,580 - utils_common - INFO - Batch size: 8
+2025-10-30 01:20:25,580 - utils_common - INFO - Device: cpu
+2025-10-30 01:20:25,580 - utils_common - INFO - Random seed: 42
+2025-10-30 01:20:25,581 - utils_common - INFO - Loading cached protein and ligand manifests...
+2025-10-30 01:20:25,829 - utils_common - INFO - Loaded 4 cached proteins
+2025-10-30 01:20:25,829 - utils_common - INFO - Loaded 375 cached ligands
+2025-10-30 01:20:25,830 - utils_common - INFO - Found 7 NSAID files
+2025-10-30 01:20:25,830 - utils_common - INFO - Processing NSAID file: BindingDB_11639ki.tsv
+2025-10-30 01:20:25,868 - utils_common - INFO - Loaded 796 records from BindingDB_11639ki.tsv
+2025-10-30 01:20:25,875 - utils_common - INFO - Found 796 valid records with all required fields
+2025-10-30 01:20:25,919 - utils_common - INFO - Processing NSAID file: BindingDB_13066ki.tsv
+2025-10-30 01:20:25,927 - utils_common - INFO - Loaded 105 records from BindingDB_13066ki.tsv
+2025-10-30 01:20:25,929 - utils_common - INFO - Found 105 valid records with all required fields
+2025-10-30 01:20:25,935 - utils_common - INFO - Processing NSAID file: BindingDB_17638ki.tsv
+2025-10-30 01:20:25,966 - utils_common - INFO - Loaded 505 records from BindingDB_17638ki.tsv
+2025-10-30 01:20:25,969 - utils_common - INFO - Found 505 valid records with all required fields
+2025-10-30 01:20:26,003 - utils_common - INFO - Processing NSAID file: BindingDB_50009859ki.tsv
+2025-10-30 01:20:26,016 - utils_common - INFO - Loaded 165 records from BindingDB_50009859ki.tsv
+2025-10-30 01:20:26,022 - utils_common - INFO - Found 165 valid records with all required fields
+2025-10-30 01:20:26,034 - utils_common - INFO - Processing NSAID file: BindingDB_50009860ki.tsv
+2025-10-30 01:20:26,041 - utils_common - INFO - Loaded 14 records from BindingDB_50009860ki.tsv
+2025-10-30 01:20:26,043 - utils_common - INFO - Found 14 valid records with all required fields
+2025-10-30 01:20:26,044 - utils_common - INFO - Processing NSAID file: BindingDB_50029074ki.tsv
+2025-10-30 01:20:26,051 - utils_common - INFO - Loaded 2 records from BindingDB_50029074ki.tsv
+2025-10-30 01:20:26,052 - utils_common - INFO - Found 2 valid records with all required fields
+2025-10-30 01:20:26,052 - utils_common - INFO - Processing NSAID file: BindingDB_50339185ki.tsv
+2025-10-30 01:20:26,059 - utils_common - INFO - Loaded 53 records from BindingDB_50339185ki.tsv
+2025-10-30 01:20:26,064 - utils_common - INFO - Found 53 valid records with all required fields
+2025-10-30 01:20:26,069 - utils_common - ERROR - No valid samples found with cached features!
+2025-10-30 01:20:26,072 - utils_common - ERROR - Inference failed: No valid samples found for inference

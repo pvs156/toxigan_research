@@ -1,0 +1,124 @@
+2025-10-30 00:02:50,104 - utils_common - INFO - === Stage 2: Ligand Feature Extraction ===
+2025-10-30 00:02:50,105 - utils_common - INFO - Data directory: .
+2025-10-30 00:02:50,107 - utils_common - INFO - Output directory: outputs\ligand_step
+2025-10-30 00:02:50,107 - utils_common - INFO - Max atoms: 100
+2025-10-30 00:02:50,107 - utils_common - INFO - Workers: 2
+2025-10-30 00:02:50,108 - utils_common - INFO - Found 7 TSV files: ['1S9P-DES_Validation_Affinities.tsv', '1S9Q-OHT_Validation_Affinities.tsv', '1ZUC-T98_Validation_Affinities.tsv', '2J7X-EST_Validation_Affinities.tsv', '2W8Y-486_Validation_Affinities.tsv', '2W8Y-NDR_Validation_Affinities.tsv', '3HQ5-GKK_Validation_Affinities.tsv']
+2025-10-30 00:02:50,109 - utils_common - INFO - Processing 7 TSV files for ligands
+2025-10-30 00:02:50,109 - utils_common - INFO - Processing: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:02:50,132 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:02:50,154 - utils_common - INFO - Processing: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:02:50,165 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:02:50,287 - utils_common - INFO - Processing: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:02:50,311 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:02:50,442 - utils_common - INFO - Processing: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:02:50,455 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:02:50,472 - utils_common - INFO - Processing: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:02:50,502 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:02:51,005 - utils_common - INFO - Processing: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:02:51,018 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:02:51,111 - utils_common - INFO - Processing: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:02:51,130 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:02:51,253 - utils_common - INFO - QC Statistics: {'INVALID_SMILES': 383}
+2025-10-30 00:02:51,266 - utils_common - INFO - Found 0 unique SMILES
+2025-10-30 00:02:51,267 - utils_common - INFO - Created 383 pair mappings
+2025-10-30 00:02:51,267 - utils_common - INFO - Generating 3D molecular graphs...
+2025-10-30 00:04:00,461 - utils_common - INFO - === Stage 2: Ligand Feature Extraction ===
+2025-10-30 00:04:00,461 - utils_common - INFO - Data directory: .
+2025-10-30 00:04:00,462 - utils_common - INFO - Output directory: outputs\ligand_step
+2025-10-30 00:04:00,462 - utils_common - INFO - Max atoms: 100
+2025-10-30 00:04:00,463 - utils_common - INFO - Workers: 1
+2025-10-30 00:04:00,466 - utils_common - INFO - Found 7 TSV files: ['1S9P-DES_Validation_Affinities.tsv', '1S9Q-OHT_Validation_Affinities.tsv', '1ZUC-T98_Validation_Affinities.tsv', '2J7X-EST_Validation_Affinities.tsv', '2W8Y-486_Validation_Affinities.tsv', '2W8Y-NDR_Validation_Affinities.tsv', '3HQ5-GKK_Validation_Affinities.tsv']
+2025-10-30 00:04:00,467 - utils_common - INFO - Processing 7 TSV files for ligands
+2025-10-30 00:04:00,467 - utils_common - INFO - Processing: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:04:00,480 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:04:00,483 - utils_common - WARNING - Failed to parse SMILES: 'CC\C(=C(\CC)c1ccc(O)cc1)c1ccc(O)cc1' -> INVALID_SMILES
+2025-10-30 00:04:00,487 - utils_common - WARNING - Failed to parse SMILES: 'CC\C(=C(/c1ccc(O)cc1)c1ccc(OCCN(C)C)cc1)c1ccccc1' -> INVALID_SMILES
+2025-10-30 00:04:00,489 - utils_common - WARNING - Failed to parse SMILES: 'CN(C)CCOc1ccc(cc1)C(=C(\CCCl)c1ccccc1)\c1ccc(O)cc1' -> INVALID_SMILES
+2025-10-30 00:04:00,491 - utils_common - WARNING - Failed to parse SMILES: 'CN(C)CCOc1ccc(cc1)C(=C(\CCO)c1ccccc1)\c1ccc(O)cc1' -> INVALID_SMILES
+2025-10-30 00:04:00,494 - utils_common - WARNING - Failed to parse SMILES: 'Cl.CNCCOc1ccc(cc1)C(=C(\CCCO)c1ccccc1)\c1ccc(O)cc1' -> INVALID_SMILES
+2025-10-30 00:04:00,496 - utils_common - INFO - Processing: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:04:00,511 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:04:00,609 - utils_common - INFO - Processing: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:04:00,627 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:04:00,721 - utils_common - INFO - Processing: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:04:00,733 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:04:00,753 - utils_common - INFO - Processing: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:04:00,785 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:04:01,211 - utils_common - INFO - Processing: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:04:01,230 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:04:01,371 - utils_common - INFO - Processing: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:04:01,386 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:04:01,511 - utils_common - INFO - QC Statistics: {'INVALID_SMILES': 383}
+2025-10-30 00:04:01,519 - utils_common - INFO - Found 0 unique SMILES
+2025-10-30 00:04:01,519 - utils_common - INFO - Created 383 pair mappings
+2025-10-30 00:04:01,520 - utils_common - INFO - Generating 3D molecular graphs...
+2025-10-30 00:05:08,735 - utils_common - INFO - === Stage 2: Ligand Feature Extraction ===
+2025-10-30 00:05:08,738 - utils_common - INFO - Data directory: .
+2025-10-30 00:05:08,740 - utils_common - INFO - Output directory: outputs\ligand_step
+2025-10-30 00:05:08,740 - utils_common - INFO - Max atoms: 100
+2025-10-30 00:05:08,740 - utils_common - INFO - Workers: 1
+2025-10-30 00:05:08,742 - utils_common - INFO - Found 7 TSV files: ['1S9P-DES_Validation_Affinities.tsv', '1S9Q-OHT_Validation_Affinities.tsv', '1ZUC-T98_Validation_Affinities.tsv', '2J7X-EST_Validation_Affinities.tsv', '2W8Y-486_Validation_Affinities.tsv', '2W8Y-NDR_Validation_Affinities.tsv', '3HQ5-GKK_Validation_Affinities.tsv']
+2025-10-30 00:05:08,743 - utils_common - INFO - Processing 7 TSV files for ligands
+2025-10-30 00:05:08,743 - utils_common - INFO - Processing: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:05:08,777 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:05:08,800 - utils_common - INFO - Processing: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:05:08,814 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:05:08,931 - utils_common - INFO - Processing: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:05:08,947 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:05:09,044 - utils_common - INFO - Processing: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:05:09,057 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:05:09,075 - utils_common - INFO - Processing: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:05:09,103 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:05:09,482 - utils_common - INFO - Processing: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:05:09,491 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:05:09,578 - utils_common - INFO - Processing: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:05:09,593 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:05:09,741 - utils_common - INFO - QC Statistics: {'unique_smiles': 375, 'total_processed': 383}
+2025-10-30 00:05:09,749 - utils_common - INFO - Found 375 unique SMILES
+2025-10-30 00:05:09,749 - utils_common - INFO - Created 383 pair mappings
+2025-10-30 00:05:09,749 - utils_common - INFO - Generating 3D molecular graphs...
+2025-10-30 00:05:11,538 - utils_common - INFO - Successfully processed 0 molecules
+2025-10-30 00:05:11,731 - utils_common - INFO - Saved ligand manifest: outputs\ligand_step\ligand_manifest.parquet
+2025-10-30 00:05:11,732 - utils_common - INFO - Saved pair index: outputs\ligand_step\pair_index_lig.parquet
+2025-10-30 00:05:11,732 - utils_common - INFO - === Stage 2 Complete ===
+2025-10-30 00:05:11,732 - utils_common - INFO - Runtime: 2.99 seconds
+2025-10-30 00:05:11,732 - utils_common - INFO - Unique molecules: 0
+2025-10-30 00:05:11,732 - utils_common - INFO - Cache directory: C:\Users\Asus\Downloads\Projects\toxigan\outputs\ligand_step\cache\lig
+2025-10-30 00:13:16,553 - utils_common - INFO - === Stage 2: Ligand Feature Extraction ===
+2025-10-30 00:13:16,556 - utils_common - INFO - Data directory: .
+2025-10-30 00:13:16,556 - utils_common - INFO - Output directory: outputs\ligand_step
+2025-10-30 00:13:16,556 - utils_common - INFO - Max atoms: 100
+2025-10-30 00:13:16,557 - utils_common - INFO - Workers: 1
+2025-10-30 00:13:16,558 - utils_common - INFO - Found 7 TSV files: ['1S9P-DES_Validation_Affinities.tsv', '1S9Q-OHT_Validation_Affinities.tsv', '1ZUC-T98_Validation_Affinities.tsv', '2J7X-EST_Validation_Affinities.tsv', '2W8Y-486_Validation_Affinities.tsv', '2W8Y-NDR_Validation_Affinities.tsv', '3HQ5-GKK_Validation_Affinities.tsv']
+2025-10-30 00:13:16,558 - utils_common - INFO - Processing 7 TSV files for ligands
+2025-10-30 00:13:16,558 - utils_common - INFO - Processing: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:13:16,586 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:13:16,607 - utils_common - INFO - Processing: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:13:16,615 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:13:16,694 - utils_common - INFO - Processing: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:13:16,704 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:13:16,757 - utils_common - INFO - Processing: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:13:16,766 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:13:16,783 - utils_common - INFO - Processing: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:13:16,812 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:13:17,067 - utils_common - INFO - Processing: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:13:17,076 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:13:17,137 - utils_common - INFO - Processing: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:13:17,150 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:13:17,235 - utils_common - INFO - QC Statistics: {'unique_smiles': 375, 'total_processed': 383}
+2025-10-30 00:13:17,242 - utils_common - INFO - Found 375 unique SMILES
+2025-10-30 00:13:17,243 - utils_common - INFO - Created 383 pair mappings
+2025-10-30 00:13:17,243 - utils_common - INFO - Generating molecular representations (3D graphs with 2D fallback)...
+2025-10-30 00:17:52,878 - utils_common - INFO - Successfully processed 375 molecules
+2025-10-30 00:17:52,885 - utils_common - INFO - Representation type statistics:
+2025-10-30 00:17:52,885 - utils_common - INFO -   3D_GRAPH: 375
+2025-10-30 00:17:52,886 - utils_common - INFO - QC flag statistics:
+2025-10-30 00:17:52,886 - utils_common - INFO -   OK: 335
+2025-10-30 00:17:52,886 - utils_common - INFO -   UFF_PARTIAL: 40
+2025-10-30 00:17:53,049 - utils_common - INFO - Saved ligand manifest: outputs\ligand_step\ligand_manifest.parquet
+2025-10-30 00:17:53,049 - utils_common - INFO - Saved pair index: outputs\ligand_step\pair_index_lig.parquet
+2025-10-30 00:17:53,049 - utils_common - INFO - === Stage 2 Complete ===
+2025-10-30 00:17:53,050 - utils_common - INFO - Runtime: 276.49 seconds
+2025-10-30 00:17:53,050 - utils_common - INFO - Unique molecules: 375
+2025-10-30 00:17:53,050 - utils_common - INFO - Cache directory: C:\Users\Asus\Downloads\Projects\toxigan\outputs\ligand_step\cache\lig

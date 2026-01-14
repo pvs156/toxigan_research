@@ -1,0 +1,7 @@
+﻿id,NSAID_name,canonical_SMILES_structure
+CHEMBL521,Ibuprofen,CC(C)Cc1ccc(C(C)C(=O)O)cc1
+CHEMBL139, Diclofenac,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl
+CHEMBL154, Naproxen,COc1ccc2cc([C@H](C)C(=O)O)ccc2c1
+CHEMBL25, Aspirin,CC(=O)Oc1ccccc1C(=O)O
+CHEMBL6, Indomethacin,COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1
+CHEMBL118,Celecoxib,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1

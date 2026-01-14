@@ -1,0 +1,23 @@
+{
+  "total_samples": 54,
+  "drugs": [
+    "ibuprofen",
+    "naproxen",
+    "aspirin",
+    "celecoxib",
+    "diclofenac",
+    "indomethacin",
+    "meloxicam",
+    "piroxicam",
+    "acetaminophen"
+  ],
+  "receptors": [
+    "ESR1",
+    "ESR2",
+    "AR",
+    "ERRg",
+    "SHBG",
+    "PR"
+  ],
+  "combinations": 54
+}

@@ -1,0 +1,18 @@
+2025-10-30 01:26:47,262 - utils_common - INFO - === Stage 5: NSAID Inference ===
+2025-10-30 01:26:47,263 - utils_common - INFO - Model path: outputs\models\best_model.pt
+2025-10-30 01:26:47,263 - utils_common - INFO - NSAID directory: demo_nsaid_dir
+2025-10-30 01:26:47,263 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 01:26:47,263 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 01:26:47,263 - utils_common - INFO - Output directory: outputs\inference_demo_fixed
+2025-10-30 01:26:47,264 - utils_common - INFO - Batch size: 8
+2025-10-30 01:26:47,264 - utils_common - INFO - Device: cpu
+2025-10-30 01:26:47,264 - utils_common - INFO - Random seed: 42
+2025-10-30 01:26:47,264 - utils_common - INFO - Loading cached protein and ligand manifests...
+2025-10-30 01:26:47,670 - utils_common - INFO - Loaded 4 cached proteins
+2025-10-30 01:26:47,670 - utils_common - INFO - Loaded 375 cached ligands
+2025-10-30 01:26:47,692 - utils_common - INFO - Found 1 NSAID files
+2025-10-30 01:26:47,692 - utils_common - INFO - Processing NSAID file: demo_nsaid_fixed.tsv
+2025-10-30 01:26:47,702 - utils_common - INFO - Loaded 5 records from demo_nsaid_fixed.tsv
+2025-10-30 01:26:47,711 - utils_common - INFO - Found 5 valid records with all required fields
+2025-10-30 01:26:47,717 - utils_common - ERROR - No valid samples found with cached features!
+2025-10-30 01:26:47,718 - utils_common - ERROR - Inference failed: No valid samples found for inference

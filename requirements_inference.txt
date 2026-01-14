@@ -1,0 +1,33 @@
+# Stage 5: NSAID Inference Requirements
+# Core dependencies for model inference
+
+# PyTorch ecosystem
+torch>=2.0.0
+torch-geometric>=2.4.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Scientific computing
+scipy>=1.10.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# File I/O
+pyarrow>=12.0.0  # For parquet files
+
+# Molecular processing (if needed for fallback)
+rdkit>=2023.3.1
+
+# Protein embeddings (if needed for new proteins)
+transformers>=4.30.0
+torch>=2.0.0
+
+# Utilities
+pathlib2>=2.3.7; python_version < "3.4"
+
+
+
+

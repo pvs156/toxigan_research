@@ -1,0 +1,120 @@
+2025-10-30 01:11:17,132 - utils_common - INFO - === Stage 4: Full Model Training ===
+2025-10-30 01:11:17,133 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:11:17,133 - utils_common - INFO - Save directory: outputs\models
+2025-10-30 01:11:17,133 - utils_common - INFO - Log directory: outputs\training_logs
+2025-10-30 01:11:17,133 - utils_common - INFO - Epochs: 10
+2025-10-30 01:11:17,134 - utils_common - INFO - Batch size: 32
+2025-10-30 01:11:17,134 - utils_common - INFO - Learning rate: 0.001
+2025-10-30 01:11:17,134 - utils_common - INFO - Optimizer: adamw
+2025-10-30 01:11:17,134 - utils_common - INFO - Weight decay: 1e-05
+2025-10-30 01:11:17,134 - utils_common - INFO - Scheduler: plateau
+2025-10-30 01:11:17,134 - utils_common - INFO - Early stopping: 10
+2025-10-30 01:11:17,134 - utils_common - INFO - Device: cpu
+2025-10-30 01:11:17,135 - utils_common - INFO - Loading dataset...
+2025-10-30 01:11:17,571 - utils_common - WARNING - No validation split found. Creating 80/20 train/val split.
+2025-10-30 01:11:17,571 - utils_common - INFO - Dataset sizes: Train=296, Val=75, Test=0
+2025-10-30 01:11:17,587 - utils_common - INFO - Created data loaders: 10 train batches, 3 val batches
+2025-10-30 01:11:17,587 - utils_common - INFO - Creating improved model...
+2025-10-30 01:11:17,705 - utils_common - INFO - Model parameters: 165,441 total, 165,441 trainable
+2025-10-30 01:11:17,706 - utils_common - ERROR - Training failed: ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'
+2025-10-30 01:11:54,175 - utils_common - INFO - === Stage 4: Full Model Training ===
+2025-10-30 01:11:54,176 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:11:54,176 - utils_common - INFO - Save directory: outputs\models
+2025-10-30 01:11:54,176 - utils_common - INFO - Log directory: outputs\training_logs
+2025-10-30 01:11:54,177 - utils_common - INFO - Epochs: 10
+2025-10-30 01:11:54,177 - utils_common - INFO - Batch size: 32
+2025-10-30 01:11:54,177 - utils_common - INFO - Learning rate: 0.001
+2025-10-30 01:11:54,177 - utils_common - INFO - Optimizer: adamw
+2025-10-30 01:11:54,177 - utils_common - INFO - Weight decay: 1e-05
+2025-10-30 01:11:54,177 - utils_common - INFO - Scheduler: plateau
+2025-10-30 01:11:54,177 - utils_common - INFO - Early stopping: 10
+2025-10-30 01:11:54,177 - utils_common - INFO - Device: cpu
+2025-10-30 01:11:54,177 - utils_common - INFO - Loading dataset...
+2025-10-30 01:11:54,347 - utils_common - WARNING - No validation split found. Creating 80/20 train/val split.
+2025-10-30 01:11:54,347 - utils_common - INFO - Dataset sizes: Train=296, Val=75, Test=0
+2025-10-30 01:11:54,356 - utils_common - INFO - Created data loaders: 10 train batches, 3 val batches
+2025-10-30 01:11:54,357 - utils_common - INFO - Creating improved model...
+2025-10-30 01:11:54,447 - utils_common - INFO - Model parameters: 165,441 total, 165,441 trainable
+2025-10-30 01:11:54,451 - utils_common - INFO - Starting training...
+2025-10-30 01:11:54,452 - utils_common - INFO - Epoch 1/10
+2025-10-30 01:11:54,842 - utils_common - ERROR - Training failed: name 'global_mean_pool' is not defined
+2025-10-30 01:12:36,996 - utils_common - INFO - === Stage 4: Full Model Training ===
+2025-10-30 01:12:36,997 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:12:36,998 - utils_common - INFO - Save directory: outputs\models
+2025-10-30 01:12:36,999 - utils_common - INFO - Log directory: outputs\training_logs
+2025-10-30 01:12:36,999 - utils_common - INFO - Epochs: 10
+2025-10-30 01:12:36,999 - utils_common - INFO - Batch size: 32
+2025-10-30 01:12:36,999 - utils_common - INFO - Learning rate: 0.001
+2025-10-30 01:12:36,999 - utils_common - INFO - Optimizer: adamw
+2025-10-30 01:12:37,000 - utils_common - INFO - Weight decay: 1e-05
+2025-10-30 01:12:37,000 - utils_common - INFO - Scheduler: plateau
+2025-10-30 01:12:37,000 - utils_common - INFO - Early stopping: 10
+2025-10-30 01:12:37,000 - utils_common - INFO - Device: cpu
+2025-10-30 01:12:37,000 - utils_common - INFO - Loading dataset...
+2025-10-30 01:12:37,178 - utils_common - WARNING - No validation split found. Creating 80/20 train/val split.
+2025-10-30 01:12:37,179 - utils_common - INFO - Dataset sizes: Train=296, Val=75, Test=0
+2025-10-30 01:12:37,186 - utils_common - INFO - Created data loaders: 10 train batches, 3 val batches
+2025-10-30 01:12:37,186 - utils_common - INFO - Creating improved model...
+2025-10-30 01:12:37,292 - utils_common - INFO - Model parameters: 165,441 total, 165,441 trainable
+2025-10-30 01:12:37,293 - utils_common - INFO - Starting training...
+2025-10-30 01:12:37,294 - utils_common - INFO - Epoch 1/10
+2025-10-30 01:12:39,954 - utils_common - INFO -   Train Loss: 24.6641, RMSE: 5.072, R²: -13.241
+2025-10-30 01:12:39,957 - utils_common - INFO -   Val Loss: 3.5869, RMSE: 1.997, R²: -1.027
+2025-10-30 01:12:40,012 - utils_common - INFO -   New best model saved (epoch 1)
+2025-10-30 01:12:40,014 - utils_common - INFO - Epoch 2/10
+2025-10-30 01:12:42,195 - utils_common - INFO -   Train Loss: 7.8996, RMSE: 2.831, R²: -3.437
+2025-10-30 01:12:42,195 - utils_common - INFO -   Val Loss: 2.1482, RMSE: 1.440, R²: -0.054
+2025-10-30 01:12:42,235 - utils_common - INFO -   New best model saved (epoch 2)
+2025-10-30 01:12:42,237 - utils_common - INFO - Epoch 3/10
+2025-10-30 01:12:44,825 - utils_common - INFO -   Train Loss: 4.4053, RMSE: 2.121, R²: -1.491
+2025-10-30 01:12:44,825 - utils_common - INFO -   Val Loss: 2.5757, RMSE: 1.471, R²: -0.100
+2025-10-30 01:12:44,826 - utils_common - INFO - Epoch 4/10
+2025-10-30 01:12:47,073 - utils_common - INFO -   Train Loss: 3.4245, RMSE: 1.857, R²: -0.908
+2025-10-30 01:12:47,073 - utils_common - INFO -   Val Loss: 3.6789, RMSE: 1.737, R²: -0.533
+2025-10-30 01:12:47,073 - utils_common - INFO - Epoch 5/10
+2025-10-30 01:12:49,250 - utils_common - INFO -   Train Loss: 2.8486, RMSE: 1.720, R²: -0.638
+2025-10-30 01:12:49,251 - utils_common - INFO -   Val Loss: 4.4915, RMSE: 1.924, R²: -0.881
+2025-10-30 01:12:49,251 - utils_common - INFO - Epoch 6/10
+2025-10-30 01:12:51,459 - utils_common - INFO -   Train Loss: 2.5756, RMSE: 1.585, R²: -0.390
+2025-10-30 01:12:51,459 - utils_common - INFO -   Val Loss: 4.6718, RMSE: 1.963, R²: -0.959
+2025-10-30 01:12:51,459 - utils_common - INFO - Epoch 7/10
+2025-10-30 01:12:53,651 - utils_common - INFO -   Train Loss: 2.7816, RMSE: 1.688, R²: -0.576
+2025-10-30 01:12:53,652 - utils_common - INFO -   Val Loss: 4.1544, RMSE: 1.847, R²: -0.734
+2025-10-30 01:12:53,652 - utils_common - INFO - Epoch 8/10
+2025-10-30 01:12:56,168 - utils_common - INFO -   Train Loss: 2.4807, RMSE: 1.586, R²: -0.392
+2025-10-30 01:12:56,169 - utils_common - INFO -   Val Loss: 4.2366, RMSE: 1.866, R²: -0.769
+2025-10-30 01:12:56,169 - utils_common - INFO - Epoch 9/10
+2025-10-30 01:12:58,818 - utils_common - INFO -   Train Loss: 2.5430, RMSE: 1.627, R²: -0.465
+2025-10-30 01:12:58,818 - utils_common - INFO -   Val Loss: 4.3628, RMSE: 1.894, R²: -0.822
+2025-10-30 01:12:58,819 - utils_common - INFO - Epoch 10/10
+2025-10-30 01:13:01,008 - utils_common - INFO -   Train Loss: 2.5268, RMSE: 1.620, R²: -0.453
+2025-10-30 01:13:01,010 - utils_common - INFO -   Val Loss: 4.6850, RMSE: 1.964, R²: -0.960
+2025-10-30 01:13:01,051 - utils_common - INFO - Creating training plots...
+2025-10-30 01:13:05,986 - utils_common - INFO - ================================================================================
+2025-10-30 01:13:05,987 - utils_common - INFO - TRAINING SUMMARY
+2025-10-30 01:13:05,987 - utils_common - INFO - ================================================================================
+2025-10-30 01:13:05,987 - utils_common - INFO - Epoch    Train Loss   Val Loss     Val MAE    Val R²     Val RMSE  
+2025-10-30 01:13:05,987 - utils_common - INFO - ----------------------------------------------------------------------
+2025-10-30 01:13:05,987 - utils_common - INFO - 1        24.6641      3.5869       1.513      -1.027     1.997     
+2025-10-30 01:13:05,987 - utils_common - INFO - 2        7.8996       2.1482       1.074      -0.054     1.440      *
+2025-10-30 01:13:05,988 - utils_common - INFO - 3        4.4053       2.5757       1.238      -0.100     1.471     
+2025-10-30 01:13:05,989 - utils_common - INFO - 4        3.4245       3.6789       1.536      -0.533     1.737     
+2025-10-30 01:13:05,990 - utils_common - INFO - 5        2.8486       4.4915       1.719      -0.881     1.924     
+2025-10-30 01:13:05,990 - utils_common - INFO - 6        2.5756       4.6718       1.755      -0.959     1.963     
+2025-10-30 01:13:05,990 - utils_common - INFO - 7        2.7816       4.1544       1.647      -0.734     1.847     
+2025-10-30 01:13:05,990 - utils_common - INFO - 8        2.4807       4.2366       1.665      -0.769     1.866     
+2025-10-30 01:13:05,991 - utils_common - INFO - 9        2.5430       4.3628       1.691      -0.822     1.894     
+2025-10-30 01:13:05,991 - utils_common - INFO - 10       2.5268       4.6850       1.755      -0.960     1.964     
+2025-10-30 01:13:05,991 - utils_common - INFO - 
+2025-10-30 01:13:05,992 - utils_common - INFO - Best epoch: 2
+2025-10-30 01:13:05,992 - utils_common - INFO - Best validation metrics:
+2025-10-30 01:13:05,992 - utils_common - INFO -   RMSE: 1.440
+2025-10-30 01:13:05,992 - utils_common - INFO -   MAE: 1.074
+2025-10-30 01:13:05,992 - utils_common - INFO -   R²: -0.054
+2025-10-30 01:13:05,992 - utils_common - INFO -   Pearson R: 0.321
+2025-10-30 01:13:05,992 - utils_common - INFO -   Spearman R: 0.152
+2025-10-30 01:13:05,992 - utils_common - INFO - ================================================================================
+2025-10-30 01:13:05,992 - utils_common - INFO - === Training Complete ===
+2025-10-30 01:13:05,992 - utils_common - INFO - Runtime: 29.00 seconds (0.5 minutes)
+2025-10-30 01:13:05,993 - utils_common - INFO - Best model saved to: outputs\models\best_model.pt
+2025-10-30 01:13:05,993 - utils_common - INFO - Training logs saved to: outputs\training_logs

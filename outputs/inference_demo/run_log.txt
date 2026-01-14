@@ -1,0 +1,78 @@
+2025-10-30 01:21:09,057 - utils_common - INFO - === Stage 5: NSAID Inference ===
+2025-10-30 01:21:09,057 - utils_common - INFO - Model path: outputs\models\best_model.pt
+2025-10-30 01:21:09,058 - utils_common - INFO - NSAID directory: .
+2025-10-30 01:21:09,058 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 01:21:09,058 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 01:21:09,058 - utils_common - INFO - Output directory: outputs\inference_demo
+2025-10-30 01:21:09,058 - utils_common - INFO - Batch size: 8
+2025-10-30 01:21:09,058 - utils_common - INFO - Device: cpu
+2025-10-30 01:21:09,058 - utils_common - INFO - Random seed: 42
+2025-10-30 01:21:09,058 - utils_common - INFO - Loading cached protein and ligand manifests...
+2025-10-30 01:21:09,115 - utils_common - INFO - Loaded 4 cached proteins
+2025-10-30 01:21:09,115 - utils_common - INFO - Loaded 375 cached ligands
+2025-10-30 01:21:09,117 - utils_common - INFO - Found 8 NSAID files
+2025-10-30 01:21:09,117 - utils_common - INFO - Processing NSAID file: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:21:09,120 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:21:09,120 - utils_common - WARNING - No target sequence column found in 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:21:09,120 - utils_common - INFO - Processing NSAID file: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:21:09,124 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:21:09,124 - utils_common - WARNING - No target sequence column found in 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:21:09,124 - utils_common - INFO - Processing NSAID file: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:21:09,129 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:21:09,129 - utils_common - WARNING - No target sequence column found in 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:21:09,129 - utils_common - INFO - Processing NSAID file: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:21:09,132 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:21:09,133 - utils_common - WARNING - No target sequence column found in 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:21:09,133 - utils_common - INFO - Processing NSAID file: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:21:09,143 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:21:09,143 - utils_common - WARNING - No target sequence column found in 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:21:09,144 - utils_common - INFO - Processing NSAID file: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:21:09,147 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:21:09,148 - utils_common - WARNING - No target sequence column found in 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:21:09,148 - utils_common - INFO - Processing NSAID file: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:21:09,153 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:21:09,154 - utils_common - WARNING - No target sequence column found in 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:21:09,154 - utils_common - INFO - Processing NSAID file: demo_nsaid_inference.tsv
+2025-10-30 01:21:09,155 - utils_common - INFO - Loaded 10 records from demo_nsaid_inference.tsv
+2025-10-30 01:21:09,156 - utils_common - INFO - Found 10 valid records with all required fields
+2025-10-30 01:21:09,156 - utils_common - ERROR - No valid samples found with cached features!
+2025-10-30 01:21:09,157 - utils_common - ERROR - Inference failed: No valid samples found for inference
+2025-10-30 01:22:51,930 - utils_common - INFO - === Stage 5: NSAID Inference ===
+2025-10-30 01:22:51,930 - utils_common - INFO - Model path: outputs\models\best_model.pt
+2025-10-30 01:22:51,930 - utils_common - INFO - NSAID directory: .
+2025-10-30 01:22:51,930 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 01:22:51,930 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 01:22:51,930 - utils_common - INFO - Output directory: outputs\inference_demo
+2025-10-30 01:22:51,930 - utils_common - INFO - Batch size: 8
+2025-10-30 01:22:51,930 - utils_common - INFO - Device: cpu
+2025-10-30 01:22:51,931 - utils_common - INFO - Random seed: 42
+2025-10-30 01:22:51,931 - utils_common - INFO - Loading cached protein and ligand manifests...
+2025-10-30 01:22:52,137 - utils_common - INFO - Loaded 4 cached proteins
+2025-10-30 01:22:52,137 - utils_common - INFO - Loaded 375 cached ligands
+2025-10-30 01:22:52,143 - utils_common - INFO - Found 8 NSAID files
+2025-10-30 01:22:52,144 - utils_common - INFO - Processing NSAID file: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:22:52,149 - utils_common - INFO - Loaded 7 records from 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:22:52,150 - utils_common - WARNING - No target sequence column found in 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 01:22:52,150 - utils_common - INFO - Processing NSAID file: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:22:52,155 - utils_common - INFO - Loaded 51 records from 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:22:52,155 - utils_common - WARNING - No target sequence column found in 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 01:22:52,155 - utils_common - INFO - Processing NSAID file: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:22:52,160 - utils_common - INFO - Loaded 51 records from 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:22:52,160 - utils_common - WARNING - No target sequence column found in 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 01:22:52,160 - utils_common - INFO - Processing NSAID file: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:22:52,163 - utils_common - INFO - Loaded 8 records from 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:22:52,163 - utils_common - WARNING - No target sequence column found in 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 01:22:52,163 - utils_common - INFO - Processing NSAID file: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:22:52,172 - utils_common - INFO - Loaded 151 records from 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:22:52,172 - utils_common - WARNING - No target sequence column found in 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 01:22:52,173 - utils_common - INFO - Processing NSAID file: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:22:52,180 - utils_common - INFO - Loaded 45 records from 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:22:52,180 - utils_common - WARNING - No target sequence column found in 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 01:22:52,181 - utils_common - INFO - Processing NSAID file: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:22:52,195 - utils_common - INFO - Loaded 70 records from 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:22:52,195 - utils_common - WARNING - No target sequence column found in 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 01:22:52,196 - utils_common - INFO - Processing NSAID file: demo_nsaid_inference.tsv
+2025-10-30 01:22:52,199 - utils_common - INFO - Loaded 10 records from demo_nsaid_inference.tsv
+2025-10-30 01:22:52,205 - utils_common - INFO - Found 10 valid records with all required fields
+2025-10-30 01:22:52,208 - utils_common - ERROR - No valid samples found with cached features!
+2025-10-30 01:22:52,209 - utils_common - ERROR - Inference failed: No valid samples found for inference

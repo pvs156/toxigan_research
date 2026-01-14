@@ -1,0 +1,8 @@
+drug,smiles
+ASPIRIN,CC(=O)Oc1ccccc1C(=O)O
+CELECOXIB,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1
+DICLOFENAC,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl
+IBUPROFEN,CC(C)Cc1ccc(C(C)C(=O)O)cc1
+NAPROXEN,COc1ccc2cc([C@H](C)C(=O)O)ccc2c1
+
+

@@ -1,0 +1,14 @@
+2025-10-30 01:34:42,804 - utils_common - INFO - === Stage 2: Ligand Feature Extraction ===
+2025-10-30 01:34:42,805 - utils_common - INFO - Data directory: ibuprofen_test_dir
+2025-10-30 01:34:42,805 - utils_common - INFO - Output directory: outputs\ligand_step_ibuprofen_final
+2025-10-30 01:34:42,805 - utils_common - INFO - Max atoms: 100
+2025-10-30 01:34:42,805 - utils_common - INFO - Workers: 1
+2025-10-30 01:34:42,805 - utils_common - INFO - Found 1 TSV files: ['ibuprofen_corrected.tsv']
+2025-10-30 01:34:42,806 - utils_common - INFO - Processing 1 TSV files for ligands
+2025-10-30 01:34:42,806 - utils_common - INFO - Processing: ibuprofen_test_dir\ibuprofen_corrected.tsv
+2025-10-30 01:34:42,826 - utils_common - INFO - Loaded 1 records from ibuprofen_test_dir\ibuprofen_corrected.tsv
+2025-10-30 01:34:42,827 - utils_common - ERROR - Missing required column 'Ligand SMILES' in ibuprofen_test_dir\ibuprofen_corrected.tsv
+2025-10-30 01:34:42,828 - utils_common - INFO - QC Statistics: {}
+2025-10-30 01:34:42,830 - utils_common - INFO - Found 0 unique SMILES
+2025-10-30 01:34:42,830 - utils_common - INFO - Created 0 pair mappings
+2025-10-30 01:34:42,830 - utils_common - INFO - Generating molecular representations (3D graphs with 2D fallback)...

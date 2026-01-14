@@ -1,0 +1,30 @@
+{
+  "total_samples": 54,
+  "drugs": [
+    "acetaminophen",
+    "aspirin",
+    "celecoxib",
+    "diclofenac",
+    "ibuprofen",
+    "indomethacin",
+    "meloxicam",
+    "naproxen",
+    "piroxicam"
+  ],
+  "receptors": [
+    "AR",
+    "ERRg",
+    "ESR1",
+    "ESR2",
+    "PR",
+    "SHBG"
+  ],
+  "positive_predictions": 0,
+  "negative_predictions": 54,
+  "probability_stats": {
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0,
+    "std": 0.0
+  }
+}

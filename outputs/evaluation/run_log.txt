@@ -1,0 +1,62 @@
+2025-10-30 01:01:46,446 - utils_common - INFO - === Stage 6: Model Evaluation ===
+2025-10-30 01:01:46,447 - utils_common - INFO - Model path: outputs\model_step\best_model.pt
+2025-10-30 01:01:46,447 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:01:46,447 - utils_common - INFO - Output directory: outputs\evaluation
+2025-10-30 01:01:46,447 - utils_common - INFO - Batch size: 16
+2025-10-30 01:01:46,448 - utils_common - INFO - Device: cpu
+2025-10-30 01:01:46,448 - utils_common - INFO - Generate plots: True
+2025-10-30 01:01:46,448 - utils_common - INFO - Loading dataset components...
+2025-10-30 01:01:46,870 - utils_common - INFO - Loaded 371 total samples
+2025-10-30 01:01:46,885 - utils_common - WARNING - No test samples found! Using a subset of training data for demonstration.
+2025-10-30 01:01:46,887 - utils_common - INFO - Evaluating on 75 test samples
+2025-10-30 01:01:46,903 - utils_common - ERROR - Evaluation failed: "None of ['seq_hash'] are in the columns"
+2025-10-30 01:02:32,038 - utils_common - INFO - === Stage 6: Model Evaluation ===
+2025-10-30 01:02:32,039 - utils_common - INFO - Model path: outputs\model_step\best_model.pt
+2025-10-30 01:02:32,039 - utils_common - INFO - Dataset directory: outputs\dataset_step
+2025-10-30 01:02:32,039 - utils_common - INFO - Output directory: outputs\evaluation
+2025-10-30 01:02:32,039 - utils_common - INFO - Batch size: 16
+2025-10-30 01:02:32,039 - utils_common - INFO - Device: cpu
+2025-10-30 01:02:32,039 - utils_common - INFO - Generate plots: True
+2025-10-30 01:02:32,039 - utils_common - INFO - Loading dataset components...
+2025-10-30 01:02:32,208 - utils_common - INFO - Loaded 371 total samples
+2025-10-30 01:02:32,213 - utils_common - WARNING - No test samples found! Using a subset of training data for demonstration.
+2025-10-30 01:02:32,213 - utils_common - INFO - Evaluating on 75 test samples
+2025-10-30 01:02:32,220 - utils_common - INFO - Created test loader with 5 batches
+2025-10-30 01:02:32,220 - utils_common - INFO - Loading trained model from outputs\model_step\best_model.pt
+2025-10-30 01:02:32,413 - utils_common - INFO - Loaded model state dict from checkpoint
+2025-10-30 01:02:32,413 - utils_common - INFO - Model loaded and set to evaluation mode
+2025-10-30 01:02:32,413 - utils_common - INFO - Evaluating model on 5 batches...
+2025-10-30 01:02:33,041 - utils_common - INFO - Collected 75 predictions
+2025-10-30 01:02:33,041 - utils_common - INFO - Computing evaluation metrics...
+2025-10-30 01:02:33,060 - utils_common - INFO - Saved metrics to outputs\evaluation\metrics.json
+2025-10-30 01:02:33,060 - utils_common - INFO - ==================================================
+2025-10-30 01:02:33,061 - utils_common - INFO - MODEL EVALUATION RESULTS
+2025-10-30 01:02:33,061 - utils_common - INFO - ==================================================
+2025-10-30 01:02:33,061 - utils_common - INFO - Metric          Value     
+2025-10-30 01:02:33,061 - utils_common - INFO - -------------------------
+2025-10-30 01:02:33,061 - utils_common - INFO - RMSE            6.619
+2025-10-30 01:02:33,061 - utils_common - INFO - MAE             6.468
+2025-10-30 01:02:33,061 - utils_common - INFO - R²              -21.265
+2025-10-30 01:02:33,061 - utils_common - INFO - Spearman R      -0.036
+2025-10-30 01:02:33,061 - utils_common - INFO - Pearson R       -0.245
+2025-10-30 01:02:33,062 - utils_common - INFO - 
+2025-10-30 01:02:33,062 - utils_common - INFO - Additional Statistics:
+2025-10-30 01:02:33,062 - utils_common - INFO - Samples                      75
+2025-10-30 01:02:33,062 - utils_common - INFO - Mean Residual            -6.468
+2025-10-30 01:02:33,063 - utils_common - INFO - Std Residual              1.403
+2025-10-30 01:02:33,063 - utils_common - INFO - 
+2025-10-30 01:02:33,063 - utils_common - INFO - Prediction Accuracy:
+2025-10-30 01:02:33,063 - utils_common - INFO - Within ±0.5 pAff           0.0%
+2025-10-30 01:02:33,064 - utils_common - INFO - Within ±1.0 pAff           0.0%
+2025-10-30 01:02:33,064 - utils_common - INFO - Within ±2.0 pAff           0.0%
+2025-10-30 01:02:33,064 - utils_common - INFO - 
+2025-10-30 01:02:33,064 - utils_common - INFO - Data Statistics:
+2025-10-30 01:02:33,064 - utils_common - INFO - True pAff Range      5.04 - 7.85
+2025-10-30 01:02:33,064 - utils_common - INFO - Pred pAff Range      -0.02 - -0.02
+2025-10-30 01:02:33,064 - utils_common - INFO - ==================================================
+2025-10-30 01:02:33,064 - utils_common - INFO - Generating evaluation plots...
+2025-10-30 01:02:38,969 - utils_common - INFO - Plots saved to output directory
+2025-10-30 01:02:38,989 - utils_common - INFO - Saved detailed predictions to outputs\evaluation\predictions.csv
+2025-10-30 01:02:38,989 - utils_common - INFO - === Evaluation Complete ===
+2025-10-30 01:02:38,989 - utils_common - INFO - Runtime: 6.95 seconds
+2025-10-30 01:02:38,990 - utils_common - INFO - Results saved to: outputs\evaluation

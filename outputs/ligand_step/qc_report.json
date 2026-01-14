@@ -1,0 +1,8 @@
+{
+  "stage": "Stage2_Ligand_Extraction",
+  "timestamp": "2025-10-30T00:13:17.238739",
+  "statistics": {
+    "unique_smiles": 375,
+    "total_processed": 383
+  }
+}

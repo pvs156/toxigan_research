@@ -1,0 +1,106 @@
+2025-10-30 00:06:15,154 - utils_common - INFO - === Stage 3: Dataset Assembly ===
+2025-10-30 00:06:15,155 - utils_common - INFO - Data directory: C:\Users\Asus\Downloads\Projects\toxigan\data
+2025-10-30 00:06:15,155 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 00:06:15,156 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 00:06:15,156 - utils_common - INFO - Output directory: outputs\dataset_step
+2025-10-30 00:06:15,156 - utils_common - INFO - Split ratios: 0.8/0.1/0.1
+2025-10-30 00:06:15,156 - utils_common - INFO - Loading protein and ligand manifests...
+2025-10-30 00:06:15,627 - utils_common - INFO - Loaded 4 proteins and 0 ligands
+2025-10-30 00:06:15,631 - utils_common - ERROR - No TSV files found in C:\Users\Asus\Downloads\Projects\toxigan\data
+2025-10-30 00:06:43,379 - utils_common - INFO - === Stage 3: Dataset Assembly ===
+2025-10-30 00:06:43,380 - utils_common - INFO - Data directory: .
+2025-10-30 00:06:43,380 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 00:06:43,381 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 00:06:43,381 - utils_common - INFO - Output directory: outputs\dataset_step
+2025-10-30 00:06:43,382 - utils_common - INFO - Split ratios: 0.8/0.1/0.1
+2025-10-30 00:06:43,382 - utils_common - INFO - Loading protein and ligand manifests...
+2025-10-30 00:06:43,570 - utils_common - INFO - Loaded 4 proteins and 0 ligands
+2025-10-30 00:06:43,572 - utils_common - INFO - Merging protein and ligand data with affinity labels
+2025-10-30 00:06:43,572 - utils_common - INFO - Processing affinity data from: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:06:43,613 - utils_common - INFO - Processing affinity data from: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:06:43,642 - utils_common - INFO - Processing affinity data from: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:06:43,660 - utils_common - INFO - Processing affinity data from: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:06:43,677 - utils_common - INFO - Processing affinity data from: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:06:43,727 - utils_common - INFO - Processing affinity data from: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:06:43,746 - utils_common - INFO - Processing affinity data from: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:06:43,771 - utils_common - INFO - Merge QC Statistics: {'invalid_ligand': 383}
+2025-10-30 00:06:43,776 - utils_common - INFO - Before deduplication: 0 samples
+2025-10-30 00:18:31,714 - utils_common - INFO - === Stage 3: Dataset Assembly ===
+2025-10-30 00:18:31,715 - utils_common - INFO - Data directory: .
+2025-10-30 00:18:31,715 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 00:18:31,715 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 00:18:31,715 - utils_common - INFO - Output directory: outputs\dataset_step
+2025-10-30 00:18:31,715 - utils_common - INFO - Split ratios: 0.8/0.1/0.1
+2025-10-30 00:18:31,715 - utils_common - INFO - Loading protein and ligand manifests...
+2025-10-30 00:18:31,980 - utils_common - INFO - Loaded 4 proteins and 375 ligands
+2025-10-30 00:18:31,981 - utils_common - INFO - Merging protein and ligand data with affinity labels
+2025-10-30 00:18:31,981 - utils_common - INFO - Processing affinity data from: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:18:32,044 - utils_common - INFO - Processing affinity data from: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:18:32,112 - utils_common - INFO - Processing affinity data from: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:18:32,149 - utils_common - INFO - Processing affinity data from: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:18:32,157 - utils_common - INFO - Processing affinity data from: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:18:32,226 - utils_common - INFO - Processing affinity data from: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:18:32,250 - utils_common - INFO - Processing affinity data from: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:18:32,285 - utils_common - INFO - Merge QC Statistics: {'valid_samples': 379, 'missing_affinity': 4}
+2025-10-30 00:18:32,286 - utils_common - INFO - Before deduplication: 379 samples
+2025-10-30 00:18:32,326 - utils_common - INFO - After deduplication: 371 unique samples
+2025-10-30 00:18:32,327 - utils_common - INFO - Created 371 samples
+2025-10-30 00:18:32,327 - utils_common - INFO - Performing scaffold-based train/val/test split...
+2025-10-30 00:18:32,662 - utils_common - INFO - Split sizes: Train=296, Val=37, Test=38
+2025-10-30 00:18:32,931 - utils_common - INFO - Split validation passed - no scaffold leakage detected
+2025-10-30 00:18:32,973 - utils_common - INFO - Saved samples: outputs\dataset_step\samples.parquet
+2025-10-30 00:18:32,973 - utils_common - INFO - Saved split assignments: outputs\dataset_step\split_assignments.parquet
+2025-10-30 00:18:32,973 - utils_common - INFO - Creating PyTorch dataset...
+2025-10-30 00:18:32,990 - utils_common - ERROR - Dataset test failed: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source of the checkpoint[0m. 
+	(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+	(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.
+	WeightsUnpickler error: Unsupported global: GLOBAL torch_geometric.data.data.Data was not an allowed global by default. Please use `torch.serialization.add_safe_globals([torch_geometric.data.data.Data])` or the `torch.serialization.safe_globals([torch_geometric.data.data.Data])` context manager to allowlist this global if you trust this class/function.
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+2025-10-30 00:18:32,990 - utils_common - INFO - === Dataset Statistics ===
+2025-10-30 00:18:32,990 - utils_common - INFO - Total samples: 371
+2025-10-30 00:18:32,991 - utils_common - INFO - Unique proteins: 4
+2025-10-30 00:18:32,991 - utils_common - INFO - Unique ligands: 371
+2025-10-30 00:18:32,991 - utils_common - INFO - pAff range: 4.15 - 11.44
+2025-10-30 00:18:32,992 - utils_common - INFO - pAff mean ± std: 7.42 ± 1.44
+2025-10-30 00:18:32,992 - utils_common - INFO - Affinity types: {'Ki': np.int64(22), 'Kd': np.int64(3), 'IC50': np.int64(241), 'EC50': np.int64(106)}
+2025-10-30 00:19:23,433 - utils_common - INFO - === Stage 3: Dataset Assembly ===
+2025-10-30 00:19:23,434 - utils_common - INFO - Data directory: .
+2025-10-30 00:19:23,434 - utils_common - INFO - Protein directory: outputs\protein_step
+2025-10-30 00:19:23,434 - utils_common - INFO - Ligand directory: outputs\ligand_step
+2025-10-30 00:19:23,434 - utils_common - INFO - Output directory: outputs\dataset_step
+2025-10-30 00:19:23,434 - utils_common - INFO - Split ratios: 0.8/0.1/0.1
+2025-10-30 00:19:23,434 - utils_common - INFO - Loading protein and ligand manifests...
+2025-10-30 00:19:23,624 - utils_common - INFO - Loaded 4 proteins and 375 ligands
+2025-10-30 00:19:23,626 - utils_common - INFO - Merging protein and ligand data with affinity labels
+2025-10-30 00:19:23,626 - utils_common - INFO - Processing affinity data from: 1S9P-DES_Validation_Affinities.tsv
+2025-10-30 00:19:23,647 - utils_common - INFO - Processing affinity data from: 1S9Q-OHT_Validation_Affinities.tsv
+2025-10-30 00:19:23,719 - utils_common - INFO - Processing affinity data from: 1ZUC-T98_Validation_Affinities.tsv
+2025-10-30 00:19:23,790 - utils_common - INFO - Processing affinity data from: 2J7X-EST_Validation_Affinities.tsv
+2025-10-30 00:19:23,809 - utils_common - INFO - Processing affinity data from: 2W8Y-486_Validation_Affinities.tsv
+2025-10-30 00:19:24,014 - utils_common - INFO - Processing affinity data from: 2W8Y-NDR_Validation_Affinities.tsv
+2025-10-30 00:19:24,085 - utils_common - INFO - Processing affinity data from: 3HQ5-GKK_Validation_Affinities.tsv
+2025-10-30 00:19:24,181 - utils_common - INFO - Merge QC Statistics: {'valid_samples': 379, 'missing_affinity': 4}
+2025-10-30 00:19:24,184 - utils_common - INFO - Before deduplication: 379 samples
+2025-10-30 00:19:24,222 - utils_common - INFO - After deduplication: 371 unique samples
+2025-10-30 00:19:24,222 - utils_common - INFO - Created 371 samples
+2025-10-30 00:19:24,222 - utils_common - INFO - Performing scaffold-based train/val/test split...
+2025-10-30 00:19:24,760 - utils_common - INFO - Split sizes: Train=296, Val=37, Test=38
+2025-10-30 00:19:25,216 - utils_common - INFO - Split validation passed - no scaffold leakage detected
+2025-10-30 00:19:25,293 - utils_common - INFO - Saved samples: outputs\dataset_step\samples.parquet
+2025-10-30 00:19:25,295 - utils_common - INFO - Saved split assignments: outputs\dataset_step\split_assignments.parquet
+2025-10-30 00:19:25,295 - utils_common - INFO - Creating PyTorch dataset...
+2025-10-30 00:19:37,639 - utils_common - INFO - Sample test successful:
+2025-10-30 00:19:37,640 - utils_common - INFO -   Protein vector shape: torch.Size([320])
+2025-10-30 00:19:37,641 - utils_common - INFO -   Ligand graph nodes: 58
+2025-10-30 00:19:37,641 - utils_common - INFO -   Ligand graph edges: 120
+2025-10-30 00:19:37,645 - utils_common - INFO -   pAff value: 7.20
+2025-10-30 00:19:37,645 - utils_common - INFO - === Dataset Statistics ===
+2025-10-30 00:19:37,646 - utils_common - INFO - Total samples: 371
+2025-10-30 00:19:37,646 - utils_common - INFO - Unique proteins: 4
+2025-10-30 00:19:37,647 - utils_common - INFO - Unique ligands: 371
+2025-10-30 00:19:37,647 - utils_common - INFO - pAff range: 4.15 - 11.44
+2025-10-30 00:19:37,647 - utils_common - INFO - pAff mean ± std: 7.42 ± 1.44
+2025-10-30 00:19:37,648 - utils_common - INFO - Affinity types: {'Ki': np.int64(22), 'Kd': np.int64(3), 'IC50': np.int64(241), 'EC50': np.int64(106)}
+2025-10-30 00:19:37,651 - utils_common - INFO - === Stage 3 Complete ===
+2025-10-30 00:19:37,651 - utils_common - INFO - Runtime: 14.03 seconds

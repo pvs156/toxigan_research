@@ -1,0 +1,15 @@
+2025-11-09 17:32:38,949 - utils_common - INFO - ======================================================================
+2025-11-09 17:32:38,950 - utils_common - INFO - PHASE 3: SEX-DEPENDENT ANALYSIS
+2025-11-09 17:32:38,950 - utils_common - INFO - ======================================================================
+2025-11-09 17:32:38,951 - utils_common - INFO - Loading predictions...
+2025-11-09 17:32:39,002 - utils_common - INFO - Loaded 27 total predictions
+2025-11-09 17:32:39,016 - utils_common - INFO - Saved combined predictions to: outputs\phase3_sex_analysis\all_predictions_combined.csv
+2025-11-09 17:32:39,018 - utils_common - INFO - Computing disproportionity metrics...
+2025-11-09 17:32:39,075 - utils_common - INFO - Saved metrics to: outputs\phase3_sex_analysis\disproportionity_metrics.csv
+2025-11-09 17:32:39,075 - utils_common - INFO - Generating visualizations...
+2025-11-09 17:32:42,371 - utils_common - INFO - Created heatmap: outputs\phase3_sex_analysis\visualizations\drug_hormone_heatmap.png
+2025-11-09 17:32:44,901 - utils_common - INFO - Created bar chart: outputs\phase3_sex_analysis\visualizations\disproportionity_bar_chart.png
+2025-11-09 17:32:46,916 - utils_common - INFO - Created scatter plot: outputs\phase3_sex_analysis\visualizations\male_vs_female_scatter.png
+2025-11-09 17:32:46,916 - utils_common - INFO - Creating summary report...
+2025-11-09 17:32:46,929 - utils_common - INFO - Saved summary report to: outputs\phase3_sex_analysis\sex_dependent_summary.json
+2025-11-09 17:32:46,930 - utils_common - INFO - Phase 3 completed successfully!

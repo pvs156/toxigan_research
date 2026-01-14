@@ -1,0 +1,24 @@
+{
+  "stage": "Stage3_Dataset_Assembly",
+  "timestamp": "2025-10-30T00:19:37.649863",
+  "statistics": {
+    "total_samples": 371,
+    "unique_proteins": 4,
+    "unique_ligands": 371,
+    "train_samples": 296,
+    "val_samples": 37,
+    "test_samples": 38,
+    "pAff_stats": {
+      "min": 4.153044674980176,
+      "max": 11.443697499232712,
+      "mean": 7.421723446498378,
+      "std": 1.4441160858074882
+    },
+    "affinity_types": {
+      "Ki": 22,
+      "Kd": 3,
+      "IC50": 241,
+      "EC50": 106
+    }
+  }
+}

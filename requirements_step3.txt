@@ -1,0 +1,28 @@
+# Stage 3: Dataset Assembly Requirements
+
+# Core ML libraries
+torch>=2.0.0
+numpy>=1.21.0
+pandas>=1.5.0
+scikit-learn>=1.1.0
+
+# Chemistry libraries (for scaffold computation)
+rdkit>=2022.9.1
+
+# File I/O
+pyarrow>=9.0.0  # For parquet files
+
+# Utilities
+tqdm>=4.64.0
+
+
+
+
+
+
+
+
+
+
+
+

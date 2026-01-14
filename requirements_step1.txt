@@ -1,0 +1,32 @@
+# Stage 1: Protein Feature Extraction Requirements
+
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.21.0
+numpy>=1.21.0
+pandas>=1.5.0
+
+# Protein sequence processing
+biopython>=1.79
+
+# Utilities
+tqdm>=4.64.0
+scikit-learn>=1.1.0
+
+# File I/O
+pyarrow>=9.0.0  # For parquet files
+
+# Optional: CUDA support (uncomment if using GPU)
+# torch-audio  # May be needed for some transformers versions
+
+
+
+
+
+
+
+
+
+
+
+

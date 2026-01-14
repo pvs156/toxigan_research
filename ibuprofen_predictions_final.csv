@@ -1,0 +1,4 @@
+Drug,Target,Predicted_pAff,Predicted_Ki_nM,Representation
+Ibuprofen,Estrogen_Receptor_1,6.117377281188965,763.1725107379319,3D_GRAPH
+Ibuprofen,Estrogen_Receptor_2,6.122403144836426,754.3916194372765,3D_GRAPH
+Ibuprofen,Estrogen_Receptor_3,6.117415428161621,763.1054791647307,3D_GRAPH
